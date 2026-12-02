@@ -1,0 +1,4 @@
+interface:
+  display_name: "Album Metadata Tagging"
+  short_description: "Batch-tag local albums and verify embedded artwork"
+  default_prompt: "用 $album-metadata-tagging 为这个本地专辑补齐标签和封面，输出已核验的副本。"

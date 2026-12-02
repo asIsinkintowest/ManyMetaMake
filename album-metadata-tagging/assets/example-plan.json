@@ -1,0 +1,39 @@
+{
+  "album_tags": {
+    "album": "纸上航线（加曲版）",
+    "album_artist": "北窗合奏",
+    "date": "2024-09-06",
+    "genre": "Soundtrack",
+    "disc": "1/1"
+  },
+  "cover": "cover.jpg",
+  "tracks": [
+    {
+      "file": "01 起航.mp3",
+      "tags": {
+        "title": "起航",
+        "artist": "北窗合奏",
+        "track": "1/3",
+        "comment": "原发行曲序 A1"
+      }
+    },
+    {
+      "file": "02 夜航.flac",
+      "tags": {
+        "title": "夜航",
+        "artist": "北窗合奏 / 方屿",
+        "track": "2/3",
+        "comment": "原发行曲序 B1"
+      }
+    },
+    {
+      "file": "03 夜航（现场版）.m4a",
+      "tags": {
+        "title": "夜航（现场版）",
+        "artist": "方屿",
+        "track": "3/3",
+        "comment": "加曲"
+      }
+    }
+  ]
+}
